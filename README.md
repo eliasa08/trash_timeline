@@ -10,6 +10,9 @@ An interactive, scroll-driven decomposition timeline: **how long does a piece of
 - **Bars for all materials** on the same logarithmic scale, highlighting the two selected ones.
 - **Copy link** button (with a fallback if clipboard access is denied), reveal animations, a `noscript` message, and full respect for `prefers-reduced-motion`.
 
+## Web Site
+https://trash-timeline.vercel.app/
+
 ## Running it
 
 No installation or build needed:
